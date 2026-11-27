@@ -36,12 +36,39 @@ Imagens:
 
 - No jogo: 
 
+
 ## Fase 2
+
+A segunda fase é o segundo mundo que Diana irá chegar. Lá, ela se encontra com Archie e Melina, dois NPCs que contam a história do lugar onde vivem, explicando sobre como o a luz do Sol dura poucos momentos, pois estão rodeados de enormes árvores que bloqueiam a sua Luz. A protagonista também é informada que havia uma Chama da Coragem, responsável por trazer luz para aquele lugar, como uma substituição do Sol. Porém aquela chama se apagou e o novo objetivo do jogador se torna subir as árvores até a taça da chama para restaurar a luz.
+
+Ao passar o _parkour_ e chegar no topo, Diana consegue reacender a chama durante a cutscene final da fase, restaurando a luz do lugar e concluindo seu objetivo antes de ir para o ultimo mundo.
+
+Imagens:
+
+- Cutscene:
+
+- No jogo: 
 
 
 ## Fase 3
 
+A terceira fase consiste em uma cidade __Cyberpunk__ destruída pelo Ruído. o jogador não recebe nenhuma instrução de nenhum outro NPC, já que o lugar está deserto. O jogador então deve chegar ao final do parkour, onde irá se encontrar com o Ruído. Ao conversar com ele, Diana irá descobrir sua verdadeira identidade, o deus Yazel. 
 
+Ele era um deus aclamado pela sua população, mas por conta de diversas insatisfações constantes e sem saber como lidar com críticas, Yazel se revoltou contra as pessoas, causando sua transformação monstruosa. A história é contada através de uma cutscene.
+
+Ao concluir este objetivo, o jogador é levado para a cutscene final.
+
+Imagens:
+
+- Cutscene:
+
+- No jogo: 
+
+## Epilogo
+
+O jogador assiste a cutscene final onde Diana volta para a livraria. Lá, ela se lembra das aventuras que teve e muda de ideia sobre os livros de ficção, finalmente decidindo comprar um.
+
+O video apresenta o final da história.
 
 # Personagens
 
@@ -49,22 +76,21 @@ Imagens:
 
 Protagonista controlada pelo jogador.
 
-
 Diana é uma jovem que sempre gostou muito de ler e estudar, porém, sempre focando seus estudos em livros técnicos, ignorando a importância de livros de ficção.
 
 A jornada das fases se relaciona a aspectos de suas falhas e desenvolvimento pessoal.
 
 ## Ruído
 
-O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura mundos literários. Sua influência cria os ambientes alterados que Diana precisa atravessar. É o antagonista da obra, mas que aparece apenas na terceira fase.
+O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura mundos literários. 
 
 ## Amara e Desir
 
-Amara e Desir são um casal que trás o primeiro desafio para Diana. As jovens não se viam há tempos e Amara decidiu enviar uma carta para sua esposa, no final do mapa. 
+Amara e Desir são o casal que trás o primeiro desafio para Diana. 
 
 ## Archie e Melina
 
-Archie e Melina são uma familia de gigantes, em que Archie é filho de Melina, que vivem em um lugar onde há pouco Sol. Eles são responsáveis por informar Diana sobre a situação de onde vivem e contar sua história.
+Archie e Melina são uma familia de gigantes, em que Archie é filho de Melina, que vivem em um lugar onde há pouco Sol.
 
 ## Everett
 
@@ -72,4 +98,4 @@ Um gigante sábio encontrado durante a jornada da segunda fase.
 
 ## Yazel
 
-Deus do mundo da terceira fase, que no final é revelador o Próprio Ruído. Ele era um deus aclamado pela sua população, mas por conta de diversas insatisfações constantes e sem saber como lidar com críticas, Yazel se revoltou contra as pessoas, causando sua transformação monstruosa.
+Deus do mundo da terceira fase, que no final é revelador o Próprio Ruído. 

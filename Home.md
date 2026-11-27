@@ -13,10 +13,8 @@ Esta Wiki reúne informações práticas para conhecer, configurar e desenvolver
 - [[Controles e movimentação]]
 - [[Arquitetura do projeto]]
 - [[Arte e pipeline]]
-- [[Fases e level design]]
-- [[Personagens e universo]]
+- [[Personagens e universo/fases]]
 - [[Git e colaboração]]
-- [[Problemas conhecidos]]
 
 ## Informações do projeto
 

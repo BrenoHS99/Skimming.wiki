@@ -1,5 +1,25 @@
 Esta página reúne informações narrativas registradas durante o desenvolvimento como a história do jogo e seus personagens. 
 
+# Universo
+
+## Livraria
+
+
+## Tutorial
+
+
+## Fase 1
+
+
+## Fase 2
+
+
+## Fase 3
+
+
+
+# Personagens
+
 ## Diana
 
 Protagonista controlada pelo jogador.

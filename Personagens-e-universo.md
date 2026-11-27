@@ -5,28 +5,22 @@ Esta página reúne informações narrativas registradas durante o desenvolvimen
 Protagonista controlada pelo jogador.
 
 ### Caracterização
-Diana foi descrita com uma combinação de traços associados aos tipos 5, 2 e 9 do eneagrama. Entre seus conflitos estão:
-
-- Tendência a trabalhar demais.
-- Desejo de ajudar os outros.
-- Dificuldade em lidar diretamente com as próprias emoções.
+Diana é uma jovem que sempre gostou muito de ler e estudar, porém, sempre focando seus estudos em livros técnicos, ignorando a importância de livros de ficção.
 
 A jornada das fases se relaciona a aspectos de suas falhas e desenvolvimento pessoal.
 
 ## Ruído
 
-O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura mundos literários.
-
-Sua influência cria os ambientes alterados que Diana precisa atravessar.
+O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura mundos literários. Sua influência cria os ambientes alterados que Diana precisa atravessar. É o antagonista da obra, mas que aparece apenas na terceira fase.
 
 ## Archie e Melina
 
-Personagens descritos como parte de uma família de gigantes.
+Archie e Melina são uma familia de gigantes, em que Archie é filho de Melina, que vivem em um lugar onde há pouco Sol. Eles são responsáveis por informar Diana sobre a situação de onde vivem e contar sua história.
 
 ## Everett
 
-Um gigante sábio encontrado durante a jornada.
+Um gigante sábio encontrado durante a jornada por uma das fases.
 
 ## Yazel
 
-Figura associada à criação do universo narrativo.
+Deus do mundo da terceira fase, que no final é revelador o Próprio Ruído. Ele era um deus aclamado pela sua população, mas por conta de diversas insatisfações constantes e sem saber como lidar com críticas, Yazel se revoltou contra as pessoas, causando sua transformação mostruosa.

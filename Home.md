@@ -4,17 +4,15 @@
 
 Skimming é uma experiência de movimentação e exploração em que Diana atravessa ambientes inspirados em mundos literários. A jornada acontece entre uma biblioteca/livraria e universos que foram corrompidos pelo Ruído.
 
-Esta Wiki reúne informações práticas para conhecer, configurar e desenvolver o projeto.
+Esta Wiki reúne informações práticas para conhecer e entender o projeto.
 
 ## Navegação
 
 - [[Visão geral do jogo]]
-- [[Instalação e configuração]]
 - [[Controles e movimentação]]
 - [[Arquitetura do projeto]]
-- [[Arte e pipeline]]
+- [[Arte]]
 - [[Personagens e universo/fases]]
-- [[Git e colaboração]]
 
 ## Informações do projeto
 
@@ -32,8 +30,6 @@ Esta Wiki reúne informações práticas para conhecer, configurar e desenvolver
 > Confirme a versão da Unity no Unity Hub antes de abrir o projeto. A versão acima é a registrada durante o desenvolvimento e pode mudar.
 
 ## Equipe
-
-Preencha com os integrantes e suas responsabilidades:
 
 | Integrante | Responsabilidade |
 |---|---|

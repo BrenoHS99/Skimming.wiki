@@ -24,6 +24,7 @@ Esta página reúne informações narrativas registradas durante o desenvolvimen
 
 Protagonista controlada pelo jogador.
 
+
 Diana é uma jovem que sempre gostou muito de ler e estudar, porém, sempre focando seus estudos em livros técnicos, ignorando a importância de livros de ficção.
 
 A jornada das fases se relaciona a aspectos de suas falhas e desenvolvimento pessoal.
@@ -34,7 +35,7 @@ O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura
 
 ## Amara e Desir
 
-texto.
+Amara e Desir são um casal que trás o primeiro desafio para Diana. As jovens não se viam há tempos e Amara decidiu enviar uma carta para sua esposa, no final do mapa. 
 
 ## Archie e Melina
 

@@ -30,27 +30,3 @@ Um gigante sábio encontrado durante a jornada.
 ## Yazel
 
 Figura associada à criação do universo narrativo.
-
-## Mundos literários
-
-Os livros funcionam como passagem para ambientes diferentes. Cada mundo pode possuir:
-
-- Identidade visual própria.
-- Elementos narrativos específicos.
-- Obstáculos e mecânicas particulares.
-- Relação temática com a jornada de Diana.
-
-## Registro de personagens
-
-Use este modelo para novos personagens:
-
-### Nome
-
-**Função narrativa:**  
-**Aparência:**  
-**Personalidade:**  
-**Relação com Diana:**  
-**Aparição:**  
-**Estado da documentação:**  
-
-Evite incluir informações ainda não aprovadas como se fossem parte definitiva da história.

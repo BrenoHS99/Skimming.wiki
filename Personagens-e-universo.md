@@ -4,12 +4,37 @@ Esta página reúne informações narrativas registradas durante o desenvolvimen
 
 ## Livraria
 
+Lugar apresentado durante as cutscenes no começo do jogo. É o lugar que dará inicio para a jornada de Diana.
+
+Imagem:
+
 
 ## Tutorial
+
+Primeiro lugar que o jogador irá estar _in-game_ (dentro do jogo). 
+
+Nele o jogador poderá aprender os controles e algumas mecânicas básicas que serão usadas durante o jogo. Mais relevante para a experiência do jogo do que para a história.
+
+Imagem:
 
 
 ## Fase 1
 
+Primeira fase do jogo, e o primeiro mundo que Diana chega (desconsiderando o Tutorial). 
+
+A fase se passa em uma vila onde não há tristeza, não importa o que aconteça. A falta desse sentimento tira a capacidade das pessoas, contudo, de sentir saudades ou expressar devidamente seus sentimentos. Com isso a fase apresenta cores levemente mais mórbidas, para representar as consequências da falta de tristeza. 
+
+O ambiente também apresenta estar um tanto destruído, como uma consequência do Ruído, força que corrompeu parte das histórias.
+
+O objetivo de Diana (e do jogador) é entregar uma carta de Amara, uma NPC (_Non Playable Character_), para Desir, sua esposa e outra NPC que aparece no final da fase. Com isso, o jogador deve atravessar o _parkour_ até concluir seu objetivo. Nessa mesma fase, ele recebe a habilidade de planar com uma sombrinha emprestada de Amara.
+
+O desfecho da história consiste na entrega da carta de Amara para Desir, que depois se muito tempo se sente triste, com saudade de sua esposa. Este evento trás a tristeza de volta para a vila, e o jogador concluí seu objetivo, sendo levado para o próximo mundo.
+
+Imagens:
+
+- Cutscene:
+
+- No jogo: 
 
 ## Fase 2
 
@@ -43,7 +68,7 @@ Archie e Melina são uma familia de gigantes, em que Archie é filho de Melina, 
 
 ## Everett
 
-Um gigante sábio encontrado durante a jornada por uma das fases.
+Um gigante sábio encontrado durante a jornada da segunda fase.
 
 ## Yazel
 

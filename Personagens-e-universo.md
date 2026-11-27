@@ -1,10 +1,9 @@
-Esta página reúne informações narrativas registradas durante o desenvolvimento. Acrescente descrições finais, artes e relações conforme a narrativa for consolidada.
+Esta página reúne informações narrativas registradas durante o desenvolvimento como a história do jogo e seus personagens. 
 
 ## Diana
 
 Protagonista controlada pelo jogador.
 
-### Caracterização
 Diana é uma jovem que sempre gostou muito de ler e estudar, porém, sempre focando seus estudos em livros técnicos, ignorando a importância de livros de ficção.
 
 A jornada das fases se relaciona a aspectos de suas falhas e desenvolvimento pessoal.
@@ -12,6 +11,10 @@ A jornada das fases se relaciona a aspectos de suas falhas e desenvolvimento pes
 ## Ruído
 
 O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura mundos literários. Sua influência cria os ambientes alterados que Diana precisa atravessar. É o antagonista da obra, mas que aparece apenas na terceira fase.
+
+## Amara e Desir
+
+texto.
 
 ## Archie e Melina
 
@@ -23,4 +26,4 @@ Um gigante sábio encontrado durante a jornada por uma das fases.
 
 ## Yazel
 
-Deus do mundo da terceira fase, que no final é revelador o Próprio Ruído. Ele era um deus aclamado pela sua população, mas por conta de diversas insatisfações constantes e sem saber como lidar com críticas, Yazel se revoltou contra as pessoas, causando sua transformação mostruosa.
+Deus do mundo da terceira fase, que no final é revelador o Próprio Ruído. Ele era um deus aclamado pela sua população, mas por conta de diversas insatisfações constantes e sem saber como lidar com críticas, Yazel se revoltou contra as pessoas, causando sua transformação monstruosa.

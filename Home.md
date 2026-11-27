@@ -39,7 +39,11 @@ Preencha com os integrantes e suas responsabilidades:
 
 | Integrante | Responsabilidade |
 |---|---|
-| Nome | Função |
+| Breno Henrique da Silva Souza| Programador |
+| Danilo de Lima Sant’ana Campos| Programador Mobile|
+| João Lucca Medeiros Pitale | Level Designer |
+| Laura Vargas Piedemonte | Game Designer |
+| Vinicius Gabriel Almeida da Silva| Sound Designer |
 
 
 ## Documentos do TCC

@@ -4,8 +4,6 @@ A arquitetura do Skimming organiza os sistemas responsáveis pela movimentação
 
 O projeto é desenvolvido na Unity, utilizando scripts em C# para implementar as mecânicas e os comportamentos dos objetos.
 
-INSERIR IMAGEM DO DIAGRAMA DE CLASSES
-
 Sistema do Jogador
 
 O sistema do jogador é responsável pelo controle de Diana durante a experiência.
@@ -20,8 +18,6 @@ Suas principais funcionalidades incluem:
 - Teleporte.
 - Interação com elementos do cenário.
 
-INSERIR CAPTURA DOS SCRIPTS DO JOGADOR
-
 Sistema de Movimentação
 
 O sistema de movimentação controla o deslocamento do personagem e suas habilidades de parkour.
@@ -29,8 +25,6 @@ O sistema de movimentação controla o deslocamento do personagem e suas habilid
 As habilidades são utilizadas para atravessar obstáculos e alcançar diferentes áreas dos percursos.
 
 O sistema também considera as condições de ativação e recuperação das habilidades.
-
-INSERIR CAPTURA DOS SCRIPTS DE MOVIMENTAÇÃO
 
 Cenário Interativo
 
@@ -45,8 +39,6 @@ Entre os elementos utilizados no projeto estão:
 - Objetos específicos das fases.
 
 Esses elementos permitem criar diferentes desafios de parkour e ampliar as possibilidades de movimentação.
-
-INSERIR CAPTURA DOS SCRIPTS DOS ELEMENTOS INTERATIVOS
 
 Sistema de Checkpoint e Derrota
 
@@ -64,15 +56,11 @@ A interface apresenta informações necessárias durante a movimentação.
 
 Entre os elementos registrados estão os indicadores de disponibilidade das habilidades de dash, planar e teleporte.
 
-INSERIR IMAGEM DA INTERFACE DO JOGO
-
 Diagrama de Classes
 
 O diagrama de classes representa a estrutura dos sistemas e as relações entre as classes utilizadas no projeto.
 
 Ele serve como referência para compreender a organização do código e as responsabilidades de cada classe.
-
-INSERIR IMAGEM DO DIAGRAMA DE CLASSES ATUALIZADO
 
 Organização do Projeto
 

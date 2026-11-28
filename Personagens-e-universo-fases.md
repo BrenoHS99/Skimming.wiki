@@ -6,7 +6,13 @@ Esta página reúne informações narrativas registradas durante o desenvolvimen
 
 Lugar apresentado durante as cutscenes no começo do jogo. É o lugar que dará inicio para a jornada de Diana.
 
-Imagem:
+Imagem: 
+
+<img width="512" height="350" alt="292 Sem Título_20261020073446" src="https://github.com/user-attachments/assets/0a0d3cd9-ff57-4e5d-b087-d341cf087943" />
+
+
+<img width="512" height="350" alt="292 Sem Título_20261020073531" src="https://github.com/user-attachments/assets/0c5bbd2d-6b61-4ab0-8529-e3a57a004e77" />
+
 
 
 ## Tutorial
@@ -32,9 +38,15 @@ O desfecho da história consiste na entrega da carta de Amara para Desir, que de
 
 Imagens:
 
-- Cutscene:
+- Cutscene: 
+
+<img width="512" height="350" alt="292 Sem Título_20261102174339" src="https://github.com/user-attachments/assets/30fab02b-e314-47d6-99f6-9e33dc88cb2c" />
+
 
 - No jogo: 
+
+<img width="1600" height="787" alt="a728d635-ac9b-41e9-b445-7216f1cbc607" src="https://github.com/user-attachments/assets/58097a9c-d4ff-43a2-baa9-7d85491ac76c" />
+
 
 
 ## Fase 2
@@ -45,9 +57,11 @@ Ao passar o _parkour_ e chegar no topo, Diana consegue reacender a chama durante
 
 Imagens:
 
-- Cutscene:
 
 - No jogo: 
+
+
+<img width="1600" height="900" alt="e266f890-5753-4999-a52c-692bd08e00f2" src="https://github.com/user-attachments/assets/da086f85-dc67-4846-a13d-50744b192135" />
 
 
 ## Fase 3
@@ -62,7 +76,13 @@ Imagens:
 
 - Cutscene:
 
+<img width="512" height="350" alt="292 Sem Título_20261102174339" src="https://github.com/user-attachments/assets/f9d1dc06-2937-46cc-80d1-bb7a28c5602e" />
+
+
 - No jogo: 
+
+<img width="1153" height="722" alt="10490f89-ee99-44cc-9c60-20e8fbd0b6a9 (1)" src="https://github.com/user-attachments/assets/0294aa22-b925-462a-9b16-0918c3619fe4" />
+
 
 ## Epilogo
 
@@ -93,7 +113,8 @@ O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura
 ## Amara e Desir
 
 Amara
-<img width="512" height="512" alt="280 Sem Título_20261126201058" src="https://github.com/user-attachments/assets/31f31361-cb74-49bf-98c7-5e073742b856" />
+<img width="512" height="512" alt="280 Sem Título_20261126201054 (1)" src="https://github.com/user-attachments/assets/5a6d1752-ba09-4722-b8de-3352488d17b8" />
+
 
 Desir
 

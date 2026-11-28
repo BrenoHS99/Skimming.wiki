@@ -12,6 +12,7 @@ Esta Wiki reúne informações práticas para conhecer e entender o projeto.
 - [[Controles e movimentação]]
 - [[Arquitetura do projeto]]
 - [[Arte]]
+- [[Diagramas]]
 - [[Personagens e universo/fases]]
 
 ## Informações do projeto

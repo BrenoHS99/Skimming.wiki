@@ -13,22 +13,6 @@ Os modelos dos personagens e dos elementos de cenário são produzidos no Blende
 A modelagem busca uma estética estilizada, com formas simplificadas e uma identidade visual consistente entre os diferentes ambientes do jogo.
 
 
-Pintura e Materiais
-
-A pintura dos modelos utiliza técnicas de texturização e materiais estilizados.
-
-Durante o desenvolvimento, foram exploradas ferramentas de pintura para Blender, como Brushstroke Tools e Ucupaint, buscando uma aparência ilustrada e com pinceladas.
-
-Os materiais são preparados para manter a identidade visual dos modelos após a importação para o Unity.
-
-
-Personagens
-
-Os personagens podem utilizar modelos 3D sem detalhes faciais.
-
-Essa abordagem permite combinar modelos tridimensionais com ilustrações faciais, mantendo a estética estilizada do projeto.
-
-
 Importação para Unity
 
 Após a produção no Blender, os modelos são importados para o Unity, onde recebem suas configurações finais.
@@ -41,18 +25,6 @@ O processo inclui:
 - Ajustes de escala e orientação.
 - Configuração de animações e colliders, quando necessários.
 
-
-Explicação do Pipeline
-
-O fluxo de produção artística do Skimming pode ser representado pelas seguintes etapas:
-
-1. Modelagem do objeto no Blender.
-2. Preparação das UVs e texturas.
-3. Aplicação de materiais e pintura.
-4. Exportação do modelo.
-5. Importação para o Unity.
-6. Configuração dos materiais e shaders.
-7. Inserção do modelo nas cenas.
 
 Concept Art:
 

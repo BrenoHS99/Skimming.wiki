@@ -76,7 +76,7 @@ O video apresenta o final da história.
 
 Protagonista controlada pelo jogador.
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201051" src="https://github.com/user-attachments/assets/44c13665-392d-427a-ae7d-2ab1bf00d62a" />
+<img width="512" height="512" alt="280 Sem Título_20261126201051" src="https://github.com/user-attachments/assets/44c13665-392d-427a-ae7d-2ab1bf00d62a" />
 
 
 Diana é uma jovem que sempre gostou muito de ler e estudar, porém, sempre focando seus estudos em livros técnicos, ignorando a importância de livros de ficção.
@@ -85,7 +85,7 @@ A jornada das fases se relaciona a aspectos de suas falhas e desenvolvimento pes
 
 ## Ruído
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201107" src="https://github.com/user-attachments/assets/032b8e52-b658-4053-a76a-18c40ce342ce" />
+<img width="512" height="512" alt="280 Sem Título_20261126201107" src="https://github.com/user-attachments/assets/032b8e52-b658-4053-a76a-18c40ce342ce" />
 
 
 O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura mundos literários. 
@@ -93,11 +93,11 @@ O Ruído é uma força narrativa que corrompe livros, remove emoções e mistura
 ## Amara e Desir
 
 Amara
-<img width="1080" height="1080" alt="280 Sem Título_20261126201058" src="https://github.com/user-attachments/assets/31f31361-cb74-49bf-98c7-5e073742b856" />
+<img width="512" height="512" alt="280 Sem Título_20261126201058" src="https://github.com/user-attachments/assets/31f31361-cb74-49bf-98c7-5e073742b856" />
 
 Desir
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201056" src="https://github.com/user-attachments/assets/4601b941-20fa-4353-865b-af24d86e939e" />
+<img width="512" height="512" alt="280 Sem Título_20261126201056" src="https://github.com/user-attachments/assets/4601b941-20fa-4353-865b-af24d86e939e" />
 
 
 Amara e Desir são o casal que trás o primeiro desafio para Diana. 
@@ -106,11 +106,11 @@ Amara e Desir são o casal que trás o primeiro desafio para Diana.
 
 Melina
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201100" src="https://github.com/user-attachments/assets/8a00f572-58b5-4c60-b9e4-167f6b7054ba" />
+<img width="512" height="512" alt="280 Sem Título_20261126201100" src="https://github.com/user-attachments/assets/8a00f572-58b5-4c60-b9e4-167f6b7054ba" />
 
 Archie
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201058" src="https://github.com/user-attachments/assets/88d494af-c575-426b-bf75-99fd5d17735d" />
+<img width="512" height="512" alt="280 Sem Título_20261126201058" src="https://github.com/user-attachments/assets/88d494af-c575-426b-bf75-99fd5d17735d" />
 
 
 
@@ -118,14 +118,14 @@ Archie e Melina são uma familia de gigantes, em que Archie é filho de Melina, 
 
 ## Everett
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201102" src="https://github.com/user-attachments/assets/3f2e0144-43db-49e7-bf8f-f9f355f421e1" />
+<img width="512" height="512" alt="280 Sem Título_20261126201102" src="https://github.com/user-attachments/assets/3f2e0144-43db-49e7-bf8f-f9f355f421e1" />
 
 
 Um gigante sábio encontrado durante a jornada da segunda fase.
 
 ## Yazel
 
-<img width="1080" height="1080" alt="280 Sem Título_20261126201104" src="https://github.com/user-attachments/assets/2a505ca1-579d-4b6c-9dab-1313d0a8bf15" />
+<img width="512" height="512" alt="280 Sem Título_20261126201104" src="https://github.com/user-attachments/assets/2a505ca1-579d-4b6c-9dab-1313d0a8bf15" />
 
 
 Deus do mundo da terceira fase, que no final é revelador o Próprio Ruído. 
